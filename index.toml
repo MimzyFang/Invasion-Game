@@ -93,6 +93,14 @@ file = "config/modpack_defaults/options.txt"
 hash = "cb347d4e8498562ad0d83baca716283c69a4f29070dd5f298e48ae58d4a0869e"
 
 [[files]]
+file = "config/waystones-common.toml"
+hash = "93e97efa2ef233cb654ababe32a4cb412fca6ba527dd27810c9e4116b4b3a5f1"
+
+[[files]]
+file = "mods/Invasion-2.0.0+26.1.2.jar"
+hash = "19e25c57c5803a74b0148e2e2f838f514c26f1223c80f3f65749b39e0b03fc10"
+
+[[files]]
 file = "mods/animaticarefabricated.pw.toml"
 hash = "917517deac7617d106b5020b5587633609376f80ac6ba757c39a4e86c0755a08"
 metafile = true
